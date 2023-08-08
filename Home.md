@@ -4,29 +4,25 @@ Welcome to the GameNight.v2 wiki!
 MVP Feature List
 GameNight is a website for users to search games for GameNight and purchase if necessary, and interact with the community by commenting.
 
-1. New account creation, log in, log out, and guest/demo login
+New account creation, log in, log out, and guest/demo login:
+
 Users can sign up, log in, and log out.
-Users can use a demo login to try the site.
-Users can't use certain features without logging in (like posting and commenting).
-Logged in users are directed to their home feed where posts made by other users are shown.
-Logged out users are directed to a splash page asking them to login again.
-2. Hosting on Render
-3. Posts
-Logged in users can submit posts with pictures.
-Logged in users can edit and delete their own posts.
-All users can view other users' posts.
-4. Comments
-Logged in users can post comments on posts.
-Logged in users can edit and delete their own comments.
-All users can view the comments on a post
-Future Features
-5. Following
-Logged in users can follow and unfollow other users.
-Logged in users can view their followers and who they follow.
-6. Likes
-Logged in users can like and unlike posts
-Bonus Features
-7. AWS Implementation
-When submitting a post, logged in users can upload image files of approved file extensions.
-8. Search
-Logged in users can search other user's profiles and view them.
+Users can use a demo log in to try the site.
+Users can't use certain features without logging in (like adding books to a cart, making reviews).
+Logged out users are directed to a page displaying several games.
+Orders:
+
+Users should be able to view all games in their cart.
+Users should be able to add books to their cart.
+Users should be able to update the quantity of games in their cart.
+Users should be able to delete books from their cart.
+Reviews:
+
+Users should be able to view all public reviews for an item.
+Users should be able to create new reviews for the games they bought.
+Users should be able to update reviews they created.
+Users should be able to delete reviews they created.
+Likes for Reviews:
+
+User should be able to like a review created by another person.
+User should be able to unlike a review that they like
