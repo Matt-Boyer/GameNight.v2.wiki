@@ -40,16 +40,19 @@
 
 
 
-### Create Cart
+### Create/Read/Update/Delete Cart
 
 * As a logged in user, I want to be able to post to the cart.
   * When I'm on the `/new-order` page:
     * I can write and submit a new game.
 
-### Create Review
+
+
+### Create/Read/Update/Delete Review
 
 * As a logged in user, I want to be able to post to the reviews.
   * When I'm on the `/new-review` page:
     * I can write and submit a new review.
     * I can delete my review
+    * I can update my review
 
