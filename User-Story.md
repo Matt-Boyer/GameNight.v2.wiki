@@ -40,12 +40,11 @@
 
 ## FauxTweets
 
-### Create FauxTweets
+### Create Cart
 
-* As a logged in user, I want to be able to post new FauxTweets.
+* As a logged in user, I want to be able to post to the cart.
   * When I'm on the `/new-fauxtweet` page:
-    * I can write and submit a new FauxTweet.
-      * So that I can share my thoughts and memes with my friends.
+    * I can write and submit a new game.
 
 ### Viewing FauxTweets
 
