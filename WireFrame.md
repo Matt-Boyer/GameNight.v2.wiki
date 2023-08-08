@@ -8,3 +8,7 @@ LANDING PAGE
 
 Add Game To Cart
 ![Screenshot 2023-08-07 at 5 15 08 PM](https://github.com/Matt-Boyer/GameNight.v2/assets/124410350/f21d8a2a-b946-4e40-8ce8-9bf4f3750e56)
+
+
+Cart Edit Quantity/Delete
+![Screenshot 2023-08-07 at 5 19 13 PM](https://github.com/Matt-Boyer/GameNight.v2/assets/124410350/4b77685b-a398-4575-a97a-9f9ad93b40a4)
